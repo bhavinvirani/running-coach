@@ -7,18 +7,18 @@ dependencies = [
     # Pinned exactly and excluded from Dependabot auto-merge: Garmin breaks the client without notice.
     "garminconnect==0.3.17",
     "fastapi==0.165.0",
-    "uvicorn==0.54.0",
-    "pydantic==2.14.3",
+    "uvicorn==0.55.0",
+    "pydantic==2.14.4",
     # garmin:connect's CA store: python.org's macOS Python ships an OpenSSL with none.
-    "certifi==2026.10.23",
+    "certifi==2026.11.20",
 ]
 
 [dependency-groups]
 dev = [
-    "ruff==0.17.5",
+    "ruff==0.17.6",
     "mypy==2.4.1",
     "pytest==9.2.0",
-    "httpx==0.28.1",
+    "httpx==0.29.0",
     "jsonschema==4.26.0",
     "types-jsonschema==4.26.0.20261006",
 ]
