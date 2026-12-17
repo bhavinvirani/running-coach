@@ -6,8 +6,8 @@ requires-python = ">=3.12,<3.13"
 dependencies = [
     # Pinned exactly and excluded from Dependabot auto-merge: Garmin breaks the client without notice.
     "garminconnect==0.3.17",
-    "fastapi==0.165.0",
-    "uvicorn==0.55.0",
+    "fastapi==0.166.0",
+    "uvicorn==0.56.0",
     "pydantic==2.14.4",
     # garmin:connect's CA store: python.org's macOS Python ships an OpenSSL with none.
     "certifi==2026.11.20",
